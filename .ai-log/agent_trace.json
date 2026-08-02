@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "project": "ai-vehicle-doctor",
+  "session_id": "EV001_demo_001",
+  "created_at": "2026-08-02T00:00:00Z",
+  "user_input": "Xe điện sạc chậm và pin nóng",
+  "vehicle_data": {
+    "battery_temperature_c": 52,
+    "state_of_health_percent": 78,
+    "charging_status": "slow"
+  },
+  "agent_action": "retrieve battery maintenance document",
+  "tool_calls": [
+    {
+      "tool": "technical_document_search",
+      "status": "simulated",
+      "result": "battery-maintenance-guide"
+    }
+  ],
+  "risk_level": "yellow",
+  "response": "Cần kiểm tra hệ thống pin và hạn chế sạc nhanh.",
+  "delivery": {
+    "status": "local_only",
+    "message": "Committed sample trace; no remote API call was made."
+  }
+}

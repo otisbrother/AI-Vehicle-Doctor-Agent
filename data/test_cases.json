@@ -1,0 +1,15 @@
+[
+  {
+    "case_id": "TC-001",
+    "symptom": "Xe điện sạc chậm và pin nóng",
+    "vehicle_id": "EV-DEMO-001",
+    "expected_risk_level": "yellow"
+  },
+  {
+    "case_id": "TC-002",
+    "symptom": "Pin rất nóng, xe báo lỗi hệ thống điện cao áp và không sạc được",
+    "vehicle_id": "EV-DEMO-002",
+    "expected_risk_level": "red",
+    "expected_action": "Dừng hoặc hạn chế vận hành và liên hệ kỹ thuật viên"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "vehicle_id": "EV-DEMO-001",
+    "vehicle_model": "Demo EV Standard",
+    "vehicle_type": "electric",
+    "model_year": 2022,
+    "odometer_km": 42800,
+    "soc_percent": 46,
+    "battery_temperature_c": 52,
+    "state_of_health_percent": 78,
+    "charging_status": "slow",
+    "charging_power_kw": 18,
+    "dtc_code": null,
+    "last_service_date": "2026-06-15",
+    "repair_history": []
+  },
+  {
+    "vehicle_id": "EV-DEMO-002",
+    "vehicle_model": "Demo EV Long Range",
+    "vehicle_type": "electric",
+    "model_year": 2023,
+    "odometer_km": 21500,
+    "soc_percent": 12,
+    "battery_temperature_c": 61,
+    "state_of_health_percent": 91,
+    "charging_status": "not_charging",
+    "charging_power_kw": 0,
+    "dtc_code": "HV-BATT-TEMP",
+    "last_service_date": "2026-07-10",
+    "repair_history": []
+  }
+]

@@ -1,0 +1,2 @@
+# The GitHub Repo + AI Log setup uses only the Python standard library.
+# Add application dependencies here when product development begins.
