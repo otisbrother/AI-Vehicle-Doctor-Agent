@@ -59,6 +59,7 @@ từ tài xế. Gate G1 hiện tại chỉ triển khai cấu trúc repository v
 - Knowledge retrieval: vector database and RAG (planned).
 - API: FastAPI (planned).
 - Frontend: React or another web client (planned).
+  - Design / Wireframes (Figma): https://www.figma.com/design/asbdKF7ZQtCQO4jmhszRXz/demoxe?node-id=0-1&t=JNE9FXMtlrGBalgU-0
 - AI Log: local JSON traces with optional HTTP delivery.
 - Testing: Python `unittest`.
 
@@ -147,9 +148,9 @@ checklist.
 
 ## Team members and assignment
 
-| Member | Role | Assignment |
-|---|---|---|
-| Tỏa | Repository and AI Log setup | Repository structure, environment safety, AI trace pipeline, tests and setup documentation |
+| Member | Role                        | Assignment                                                                                 |
+| ------ | --------------------------- | ------------------------------------------------------------------------------------------ |
+| Tỏa    | Repository and AI Log setup | Repository structure, environment safety, AI trace pipeline, tests and setup documentation |
 
 Additional members should add their official names and assignments to this table
 before the Gate G1 submission.
